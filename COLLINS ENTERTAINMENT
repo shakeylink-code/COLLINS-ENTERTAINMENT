@@ -1,1 +1,24 @@
-create movie_app
+cd my_app
+git init
+git add .
+git commit -m "Initial commit"
+git branch
+git checkout -b feature-ui
+git add .
+git commit -m "Added movie list UI"
+git remote add origin https://github.com/your-username/my_app.git
+git branch -M main
+git push -u origin main
+git add .
+git commit -m "What you changed"
+git push
+git pull
+git status     # Check changes
+git log        # See history
+git diff       # See changes
+git branch     # List branches
+git checkout -b api-integration
+git commit -m "Connected TMDB API"
+
+git checkout -b ui-design
+git commit -m "Added movie cards UI"
